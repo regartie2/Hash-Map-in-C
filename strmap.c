@@ -3,7 +3,6 @@
 
 //Citations:
         //Was used for general information about Hash Maps in C: https://www.geeksforgeeks.org/implementation-of-hash-table-in-c-using-separate-chaining/
-        //David Eliassen helped with debugging my strmap_put function.
         //This video was used to help me with memory allocation https://www.youtube.com/watch?v=2CdUg4lVjzc
 
 /* Create a new hashtab, initialized to empty. */
